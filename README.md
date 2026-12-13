@@ -67,6 +67,7 @@ Found a problem or have an idea? Open an [issue](../../issues).
 
 ## Good to know
 
+- Farpath doesn't collect anything about you. See the [privacy policy](PRIVACY.md).
 - Your watch needs Wear OS 4 or newer. It has only been tried on a Galaxy Watch7 so far.
 - When your watch dims (with Always On Display turned on), it shows only the time, a thin outline of
   the place and your path.
