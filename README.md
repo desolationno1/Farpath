@@ -4,6 +4,8 @@
 
 <h1 align="center">Farpath</h1>
 
+<p align="center"><b>Coming soon to Google Play.</b> The store link will be added here.</p>
+
 <p align="center"><b>A landscape on your wrist that changes with the day, with a glowing path that follows your steps.</b></p>
 
 Farpath is a watch face for Wear OS watches. It was made on a Galaxy Watch7.
@@ -58,8 +60,8 @@ next to it. When the music stops, the date comes back.
 
 ## Getting Farpath
 
-**Coming to Google Play.** There's nothing to download here for now. What changed in each version is on
-the **[Releases](../../releases)** page.
+**Coming soon to Google Play.** The store link will be added here. Until then, there's nothing to
+download. What changed in each version is on the **[Releases](../../releases)** page.
 
 Found a problem or have an idea? Open an [issue](../../issues).
 
