@@ -14,7 +14,7 @@ At a glance you see:
 - **A place** whose light changes from dawn to night
 - **Your steps**, as a glowing path through the scene. It reaches the end when you reach your goal
 - **Your steps and battery** in two small pills, which you can change to show something else
-- **The song you're playing** (coming soon, see [Your song](#your-song))
+- **The song you're playing** (see [Your song](#your-song))
 
 <p align="center"><sub>The pictures use made-up numbers and songs, not real ones.</sub></p>
 
@@ -46,8 +46,8 @@ Press and hold the watch face, then tap **Customise**. You can change:
 
 ## Your song
 
-**Coming soon.** This needs the free [Now Playing](https://github.com/desolationno1/Now-Playing) app, version 1.4 or
-newer, which isn't out yet. Until then, Farpath simply shows the date.
+This needs the [Now Playing](https://github.com/desolationno1/Now-Playing) app, version 1.4 or newer, on your
+phone and watch. Without it, Farpath simply shows the date.
 
 When you play music on your phone, the date changes to **the song's name**, with a small wave flowing
 next to it. When the music stops, the date comes back.
