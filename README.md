@@ -49,24 +49,17 @@ Press and hold the watch face, then tap **Customise**. You can change:
 **Coming soon.** This needs the free [Now Playing](https://github.com/desolationno1/Now-Playing) app, version 1.4 or
 newer, which isn't out yet. Until then, Farpath simply shows the date.
 
-When you play music on your phone, the date changes to **the song's name**, then slides over to show
-**the artist**, with little bars bouncing next to it. When the music stops, the date comes back.
+When you play music on your phone, the date changes to **the song's name**, with a small wave flowing
+next to it. When the music stops, the date comes back.
 
 <p align="center">
-  <img src="docs/screenshots/song.png" width="220" alt="Song name">
-  <img src="docs/screenshots/artist.png" width="220" alt="Artist">
+  <img src="docs/screenshots/song.png" width="220" alt="Song name with a small wave">
 </p>
 
-## How to install it
+## Getting Farpath
 
-1. Download `Farpath-vX.apk` from the **[Releases](../../releases/latest)** page.
-2. Put it on your watch. Watches can't install apps from a download by tapping them, so use a phone
-   app that does it for you (for example **Wear Installer** or **Bugjaeger**), or
-   [ADB](https://developer.android.com/tools/adb): `adb install Farpath-vX.apk`.
-3. On the watch, press and hold the current watch face, swipe to the end, tap **Add watch face**
-   and choose **Farpath**.
-
-Only download Farpath from this page. Copies from other places could have been changed.
+**Coming to Google Play.** There's nothing to download here for now. What changed in each version is on
+the **[Releases](../../releases)** page.
 
 Found a problem or have an idea? Open an [issue](../../issues).
 
